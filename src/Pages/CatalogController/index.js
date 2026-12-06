@@ -4,7 +4,7 @@ import CatalogV2 from "../CatalogV2";
 import "./style.css";
 
 function CatalogController() {
-    const [mode, setMode] = useState("v2"); // default = V2
+    const [mode, setMode] = useState("legacy"); // default = V2
 
     // ✅ EASY ON/OFF FLAGS (V2 only)
     const SHOW_SUB_PRODUCTS = true;          // MAIN repeated items under product
